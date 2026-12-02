@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tt50415550",
+      "id": "tmdb:1857750",
       "type": "movie",
-      "name": "La Deuda",
+      "name": "Carmen, nada de nadie",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1855495",
+      "id": "tmdb:1857731",
       "type": "movie",
-      "name": "The Distance",
+      "name": "Quand on n'a que 10 ans",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1853203",
+      "id": "tt44434617",
       "type": "movie",
-      "name": "Serial Experiments Love",
+      "name": "Ron Funches: Eat Cookies & Die",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1852293",
+      "id": "tmdb:1857581",
       "type": "movie",
-      "name": "La Culture du vide",
+      "name": "Christmas Movie",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tt43675250",
+      "id": "tmdb:1857487",
       "type": "movie",
-      "name": "Strike Gold",
+      "name": "Días de Abril",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1850022",
+      "id": "tmdb:1857192",
       "type": "movie",
-      "name": "Blank",
+      "name": "TerraForm",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1849976",
+      "id": "tmdb:1856484",
       "type": "movie",
-      "name": "Bottled Memories",
+      "name": "Boys Don't Sing",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tt49710410",
+      "id": "tmdb:1855885",
       "type": "movie",
-      "name": "That Joke Goes Too Far: Inside Middle Man",
+      "name": "Suspiro Infinito",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tt52540478",
+      "id": "tmdb:1855445",
       "type": "movie",
-      "name": "Huw Edwards - Guilty",
+      "name": "Skąd ja Pana znam?",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1847119",
+      "id": "tmdb:1854863",
       "type": "movie",
-      "name": "Ohh Maya.. Ohh Hani...",
+      "name": "The Scoundrel's Trail",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1846342",
+      "id": "tmdb:1853708",
       "type": "movie",
-      "name": "\"la motito azul\"",
+      "name": "From Her To Me To Her",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1845179",
+      "id": "tmdb:1853279",
       "type": "movie",
-      "name": "Shrimp",
+      "name": "Hosted by AI",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1844332",
+      "id": "tmdb:1848386",
       "type": "movie",
-      "name": "Midheaven",
+      "name": "Tonight Our House Learns to Swim",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1842284",
+      "id": "tt50613830",
       "type": "movie",
-      "name": "HIGH CRIME AND ROUGH",
+      "name": "Christmas with Snoop",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1841577",
+      "id": "tmdb:1843239",
       "type": "movie",
-      "name": "Maux de ventre : nos luttes intestines",
+      "name": "Nora Hamzawi - Le spectacle",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1841526",
+      "id": "tmdb:1841672",
       "type": "movie",
-      "name": "Un sourire en plus : vivre avec la trisomie 21",
+      "name": "Dream Stealer",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1841144",
+      "id": "tmdb:1841145",
       "type": "movie",
-      "name": "Volchek",
+      "name": "Я сказал ей, что вижу монстров",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1829943",
+      "id": "tmdb:1840639",
       "type": "movie",
-      "name": "Numbers Numbers Numbers",
+      "name": "Le marquis de Sade ou les malheurs de Justine",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
-      "imdbRating": null,
-      "description": "01 Dec 2026"
+      "releaseInfo": "02 Dec 2026",
+      "imdbRating": "7.0",
+      "description": "02 Dec 2026 • IMDb 7.0"
     },
     {
-      "id": "tmdb:1829445",
+      "id": "tmdb:1839282",
       "type": "movie",
-      "name": "Dans sa bulle",
+      "name": "At the break of September",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     },
     {
-      "id": "tmdb:1829257",
+      "id": "tt51638357",
       "type": "movie",
-      "name": "Élodie Poux & Friends - La dernière volonté",
+      "name": "Das Kaff zur guten Hoffnung - Geschichten aus Burgdorf",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Dec 2026",
+      "releaseInfo": "02 Dec 2026",
       "imdbRating": null,
-      "description": "01 Dec 2026"
+      "description": "02 Dec 2026"
     }
   ]
 }
