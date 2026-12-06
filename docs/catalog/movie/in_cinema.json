@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1862387",
+      "id": "tmdb:1862971",
       "type": "movie",
-      "name": "Christmas with Delta in London",
+      "name": "Barry and His French Business Partner",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1861527",
+      "id": "tmdb:1862504",
       "type": "movie",
-      "name": "Macao: Tied With Bamboo",
+      "name": "A Sad Day in Paradise",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1860602",
+      "id": "tmdb:1862149",
       "type": "movie",
-      "name": "Flaming Maple",
+      "name": "La bruma del tiempo",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1860043",
+      "id": "tmdb:1862146",
       "type": "movie",
-      "name": "cinématographe",
+      "name": "Juan Penna",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1859507",
+      "id": "tt52744523",
       "type": "movie",
-      "name": "Kulup - Faith Carved in Time",
+      "name": "Lifeline",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tt39726348",
+      "id": "tmdb:1859695",
       "type": "movie",
-      "name": "Before the Silence Breaks",
+      "name": "A Divina Comédia: Inferno",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1859168",
+      "id": "tmdb:1858361",
       "type": "movie",
-      "name": "New Person in an Old City",
+      "name": "Can you do me a favor?",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1859091",
+      "id": "tmdb:1857259",
       "type": "movie",
-      "name": "The Open Five",
+      "name": "Slow Road to Hainan",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1859041",
+      "id": "tmdb:1856294",
       "type": "movie",
-      "name": "Head in the Clouds",
+      "name": "Le Cœur a ses raisons - Épisode spécial",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1859028",
+      "id": "tt52701165",
       "type": "movie",
-      "name": "The Kitchanian Ascents",
+      "name": "Confluence",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1858940",
+      "id": "tmdb:1854734",
       "type": "movie",
-      "name": "Biscuits",
+      "name": "Femmes, sexisme et politique",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1858556",
+      "id": "tmdb:1853567",
       "type": "movie",
-      "name": "Wie man in den Wald hineinruft",
+      "name": "Canto di Grazia",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1857351",
+      "id": "tmdb:1841611",
       "type": "movie",
-      "name": "Danke Opa",
+      "name": "A Mind Made of Glass",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tt41814580",
+      "id": "tmdb:1822826",
       "type": "movie",
-      "name": "Anouk",
+      "name": "Hubris",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1856972",
+      "id": "tt52777511",
       "type": "movie",
-      "name": "17h25",
+      "name": "Recordings of an Anonymous Woman",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1854562",
+      "id": "tmdb:1795167",
       "type": "movie",
-      "name": "Fentanyl & Co. - Die globale Bedrohung durch synthetische Drogen",
+      "name": "The Swear Jar",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1851607",
+      "id": "tt43711668",
       "type": "movie",
-      "name": "Borderline",
+      "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1843394",
+      "id": "tmdb:1788143",
       "type": "movie",
-      "name": "The Watch Dealer",
+      "name": "MILE SixTONES Stadium Tour",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1841127",
+      "id": "tmdb:1769124",
       "type": "movie",
-      "name": "Звукоизоляция",
+      "name": "Heval Birako",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     },
     {
-      "id": "tmdb:1841114",
+      "id": "tmdb:1709152",
       "type": "movie",
-      "name": "За осенью рассвет",
+      "name": "Temps Mort",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "06 Dec 2026",
+      "releaseInfo": "07 Dec 2026",
       "imdbRating": null,
-      "description": "06 Dec 2026"
+      "description": "07 Dec 2026"
     }
   ]
 }
