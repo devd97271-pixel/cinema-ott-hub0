@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1863499",
+      "id": "tmdb:1866716",
       "type": "movie",
-      "name": "大山里的孩子",
+      "name": "Torito",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1863451",
+      "id": "tmdb:1863420",
       "type": "movie",
-      "name": "Estranho Desconforto",
+      "name": "Chicago's Northern Suburbs with Geoffrey Baer",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1863183",
+      "id": "tmdb:1863047",
       "type": "movie",
-      "name": "Vortex",
+      "name": "Pensée précaire",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1862971",
+      "id": "tmdb:1862116",
       "type": "movie",
-      "name": "Barry and His French Business Partner",
+      "name": "Well, This is Awkward",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1862504",
+      "id": "tmdb:1860968",
       "type": "movie",
-      "name": "A Sad Day in Paradise",
+      "name": "Um Caos Organizado",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1862149",
+      "id": "tt43354802",
       "type": "movie",
-      "name": "La bruma del tiempo",
+      "name": "Alan Jackson: The Last Show",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1862146",
+      "id": "tt38235943",
       "type": "movie",
-      "name": "Juan Penna",
+      "name": "Heaven's Child",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tt52744523",
+      "id": "tmdb:1858397",
       "type": "movie",
-      "name": "Lifeline",
+      "name": "Filha da Ilha",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1859695",
+      "id": "tmdb:1858386",
       "type": "movie",
-      "name": "A Divina Comédia: Inferno",
+      "name": "Canto do Vento",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1858361",
+      "id": "tmdb:1858365",
       "type": "movie",
-      "name": "Can you do me a favor?",
+      "name": "Na Chamada",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1857259",
+      "id": "tmdb:1858295",
       "type": "movie",
-      "name": "Slow Road to Hainan",
+      "name": "Entre Linhas",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1856294",
+      "id": "tmdb:1857093",
       "type": "movie",
-      "name": "Le Cœur a ses raisons - Épisode spécial",
+      "name": "Le business du bien : la face cachée de la charité",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tt52701165",
+      "id": "tmdb:1856350",
       "type": "movie",
-      "name": "Confluence",
+      "name": "Kronos",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1854734",
+      "id": "tmdb:1855376",
       "type": "movie",
-      "name": "Femmes, sexisme et politique",
+      "name": "Eight Ball",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1853567",
+      "id": "tmdb:1854439",
       "type": "movie",
-      "name": "Canto di Grazia",
+      "name": "Les archives de l'ombre : Les dossiers secrets d'Hitler",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1841611",
+      "id": "tmdb:1854167",
       "type": "movie",
-      "name": "A Mind Made of Glass",
+      "name": "In Sheep's Clothing",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1822826",
+      "id": "tmdb:1851966",
       "type": "movie",
-      "name": "Hubris",
+      "name": "Klink",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1820004",
+      "id": "tmdb:1851530",
       "type": "movie",
-      "name": "The Filmmaker",
+      "name": "Les chats errants de Rome",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tt52777511",
+      "id": "tmdb:1849939",
       "type": "movie",
-      "name": "Recordings of an Anonymous Woman",
+      "name": "Canção de Ninar",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     },
     {
-      "id": "tmdb:1795167",
+      "id": "tmdb:1848098",
       "type": "movie",
-      "name": "The Swear Jar",
+      "name": "Chinamperos",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "07 Dec 2026",
+      "releaseInfo": "08 Dec 2026",
       "imdbRating": null,
-      "description": "07 Dec 2026"
+      "description": "08 Dec 2026"
     }
   ]
 }
