@@ -41,14 +41,14 @@
       "description": "22 Sep 1998 • TV-PG • IMDb 8.3 • Apple TV+"
     },
     {
-      "id": "tt2817246",
+      "id": "tmdb:237242",
       "type": "series",
-      "name": "Girlfriends' Guide to Divorce",
+      "name": "Great Guide",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/appletv_top10_s_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "02 Dec 2014",
-      "imdbRating": "7.0",
-      "description": "02 Dec 2014 • TV-14 • IMDb 7.0 • Apple TV+"
+      "releaseInfo": "16 Oct 2023",
+      "imdbRating": "10.0",
+      "description": "16 Oct 2023 • IMDb 10.0 • Apple TV+"
     }
   ]
 }

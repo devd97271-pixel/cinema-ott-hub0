@@ -41,24 +41,24 @@
       "description": "22 Sep 1998 • TV-PG • IMDb 8.3 • Amazon MX Player"
     },
     {
-      "id": "tt2817246",
+      "id": "tmdb:237242",
       "type": "series",
-      "name": "Girlfriends' Guide to Divorce",
+      "name": "Great Guide",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/mxplayer_new_s_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "02 Dec 2014",
-      "imdbRating": "7.0",
-      "description": "02 Dec 2014 • TV-14 • IMDb 7.0 • Amazon MX Player"
+      "releaseInfo": "16 Oct 2023",
+      "imdbRating": "10.0",
+      "description": "16 Oct 2023 • IMDb 10.0 • Amazon MX Player"
     },
     {
-      "id": "tt0065272",
+      "id": "tt10691888",
       "type": "series",
-      "name": "All My Children",
+      "name": "All Elite Wrestling: Dynamite",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/mxplayer_new_s_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "05 Jan 1970",
-      "imdbRating": "6.8",
-      "description": "05 Jan 1970 • TV-PG • IMDb 6.8 • Amazon MX Player"
+      "releaseInfo": "02 Oct 2019",
+      "imdbRating": "8.3",
+      "description": "02 Oct 2019 • TV-14 • IMDb 8.3 • Amazon MX Player"
     },
     {
       "id": "tt36517681",
