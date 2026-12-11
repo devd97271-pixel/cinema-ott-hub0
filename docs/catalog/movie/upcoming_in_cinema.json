@@ -1,204 +1,204 @@
 {
   "metas": [
     {
+      "id": "tmdb:1875094",
+      "type": "movie",
+      "name": "too much love (snail days)",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1875079",
+      "type": "movie",
+      "name": "The Credit",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1875019",
+      "type": "movie",
+      "name": "Cheranaattu Yaanai Thantham",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026 • A"
+    },
+    {
+      "id": "tmdb:1874987",
+      "type": "movie",
+      "name": "Sai Padananda",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1874845",
+      "type": "movie",
+      "name": "Dracula: Out of Order",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tt40668707",
+      "type": "movie",
+      "name": "Murder, He Wrote",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1874761",
+      "type": "movie",
+      "name": "A Microwave Cristinas",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1874741",
+      "type": "movie",
+      "name": "Guru: The Mentor",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026 • U"
+    },
+    {
+      "id": "tmdb:1874723",
+      "type": "movie",
+      "name": "America Aavi",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026 • U/A 16+"
+    },
+    {
+      "id": "tmdb:1874578",
+      "type": "movie",
+      "name": "4C's Dracula",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1874550",
+      "type": "movie",
+      "name": "Cordyceps",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
+      "id": "tmdb:1873369",
+      "type": "movie",
+      "name": "Ankle Socks",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": null,
+      "description": "11 Dec 2026"
+    },
+    {
       "id": "tmdb:1873337",
       "type": "movie",
       "name": "The Gon Grader",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1873334",
-      "type": "movie",
-      "name": "Project Retrograde",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1872824",
-      "type": "movie",
-      "name": "Warning",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1872664",
-      "type": "movie",
-      "name": "Hanggang Buwan",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1870638",
-      "type": "movie",
-      "name": "Segments",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1870201",
-      "type": "movie",
-      "name": "Midterms and Motherships",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": "7.0",
-      "description": "10 Dec 2026 • IMDb 7.0"
-    },
-    {
-      "id": "tmdb:1866930",
-      "type": "movie",
-      "name": "No Proof But Myself",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1866827",
-      "type": "movie",
-      "name": "Monument of Revolution",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1866671",
-      "type": "movie",
-      "name": "Farm Chick",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1865533",
-      "type": "movie",
-      "name": "Las monjas también votan",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1864852",
-      "type": "movie",
-      "name": "Otello",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1863874",
-      "type": "movie",
-      "name": "Айуандар",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
-    },
-    {
-      "id": "tmdb:1863531",
-      "type": "movie",
-      "name": "WINNER",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
-      "imdbRating": null,
-      "description": "10 Dec 2026"
+      "releaseInfo": "11 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "11 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tt51288953",
+      "id": "tmdb:1873230",
       "type": "movie",
-      "name": "Rajakkal",
+      "name": "Gravekeeper",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tmdb:1863105",
+      "id": "tmdb:1871929",
       "type": "movie",
-      "name": "Passing the Puck",
+      "name": "Mayaye 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tmdb:1862693",
+      "id": "tmdb:1871500",
       "type": "movie",
-      "name": "Iris",
+      "name": "Ignition",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tmdb:1862322",
+      "id": "tmdb:1870698",
       "type": "movie",
-      "name": "The English Faculty",
+      "name": "Am I Going Home?",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tt52960125",
+      "id": "tmdb:1870499",
       "type": "movie",
-      "name": "Openers",
+      "name": "The Last Date",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tmdb:1860772",
+      "id": "tmdb:1870476",
       "type": "movie",
-      "name": "All in Blue",
+      "name": "Oil Toil",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     },
     {
-      "id": "tmdb:1860305",
+      "id": "tt43657968",
       "type": "movie",
-      "name": "Pseudo-Us",
+      "name": "Gursheed Mohamad Singh",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "10 Dec 2026",
+      "releaseInfo": "11 Dec 2026",
       "imdbRating": null,
-      "description": "10 Dec 2026"
+      "description": "11 Dec 2026"
     }
   ]
 }
