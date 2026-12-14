@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tt53269876",
+      "id": "tmdb:1878493",
       "type": "movie",
-      "name": "La Llorona",
+      "name": "Un Mal Sueño",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1877032",
+      "id": "tmdb:1878395",
       "type": "movie",
-      "name": "ROB ME A BOSS",
+      "name": "Genesis",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1877019",
+      "id": "tmdb:1878333",
       "type": "movie",
-      "name": "Zoinks!: Bump in the Night",
+      "name": "Last Train au Zénith de Paris",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt43694435",
+      "id": "tmdb:1878292",
       "type": "movie",
-      "name": "Empeleitada",
+      "name": "La Casaccia",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1876721",
+      "id": "tmdb:1877900",
       "type": "movie",
-      "name": "Luciamorgon från Vadstena",
+      "name": "Cemetery",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1876168",
+      "id": "tmdb:1877222",
       "type": "movie",
-      "name": "together.",
+      "name": "Cora",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1875864",
+      "id": "tmdb:1876173",
       "type": "movie",
-      "name": "Horse Movie",
+      "name": "Guanti",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1874454",
+      "id": "tmdb:1875678",
       "type": "movie",
-      "name": "Fé em Cena",
+      "name": "Zumbis Universitários",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1870652",
+      "id": "tt51288894",
       "type": "movie",
-      "name": "My Brothers Keeper",
+      "name": "Muck Up Day",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt53042559",
+      "id": "tmdb:1874346",
       "type": "movie",
-      "name": "Hjälp!",
+      "name": "Golden Retriever",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
-      "imdbRating": null,
-      "description": "13 Dec 2026"
+      "releaseInfo": "14 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "14 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1868356",
+      "id": "tmdb:1873153",
       "type": "movie",
-      "name": "Oh Hell, NO!",
+      "name": "Icarus is Dead",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
-      "imdbRating": "7.0",
-      "description": "13 Dec 2026 • IMDb 7.0"
+      "releaseInfo": "14 Dec 2026",
+      "imdbRating": null,
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt53108211",
+      "id": "tmdb:1873117",
       "type": "movie",
-      "name": "Full Send",
+      "name": "The Apartment",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1863028",
+      "id": "tt53112694",
       "type": "movie",
-      "name": "L'Apogée",
+      "name": "Trees - In Six Parts",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1861463",
+      "id": "tmdb:1872848",
       "type": "movie",
-      "name": "Isack Hadjar, Le Facteur X",
+      "name": "Spiral",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1859800",
+      "id": "tmdb:1872254",
       "type": "movie",
-      "name": "Alena",
+      "name": "Britney",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt52925811",
+      "id": "tmdb:1866539",
       "type": "movie",
-      "name": "A Hever Castle Christmas",
+      "name": "Manzanita Lane",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tmdb:1856205",
+      "id": "tt51288895",
       "type": "movie",
-      "name": "The Purple jacket",
+      "name": "Chosen",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
-      "imdbRating": null,
-      "description": "13 Dec 2026"
+      "releaseInfo": "14 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "14 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1842347",
+      "id": "tmdb:1863404",
       "type": "movie",
-      "name": "APC Doomsday",
+      "name": "An Ex-Hooker's Christmas Nightmare",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt51436666",
+      "id": "tmdb:1862776",
       "type": "movie",
-      "name": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
+      "name": "NATURE MORTE",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
+      "releaseInfo": "14 Dec 2026",
       "imdbRating": null,
-      "description": "13 Dec 2026"
+      "description": "14 Dec 2026"
     },
     {
-      "id": "tt51298347",
+      "id": "tt52994172",
       "type": "movie",
-      "name": "Il Rumore del Vento",
+      "name": "THE LOST IMAGINATION",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "13 Dec 2026",
-      "imdbRating": null,
-      "description": "13 Dec 2026"
+      "releaseInfo": "14 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "14 Dec 2026 • IMDb 10.0"
     }
   ]
 }
