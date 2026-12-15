@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1878493",
+      "id": "tmdb:1880613",
       "type": "movie",
-      "name": "Un Mal Sueño",
+      "name": "The Right To Remain Silent",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "15 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1878395",
+      "id": "tmdb:1880327",
       "type": "movie",
-      "name": "Genesis",
+      "name": "The King In Australia",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
+      "releaseInfo": "15 Dec 2026",
       "imdbRating": null,
-      "description": "14 Dec 2026"
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1880237",
+      "type": "movie",
+      "name": "Holding The Flame",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1879950",
+      "type": "movie",
+      "name": "ÇA FAIT TOUJOURS RÊVER ? - AGRICULTEUR",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "15 Dec 2026 • IMDb 10.0"
+    },
+    {
+      "id": "tmdb:1879869",
+      "type": "movie",
+      "name": "Siapa Dia Sebenarnya",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1879749",
+      "type": "movie",
+      "name": "Educate Your Children",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tt44567055",
+      "type": "movie",
+      "name": "Street Birds",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878573",
+      "type": "movie",
+      "name": "La Resiliencia",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878564",
+      "type": "movie",
+      "name": "DOLIDX",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878552",
+      "type": "movie",
+      "name": "Valentina e Uma Câmera",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878547",
+      "type": "movie",
+      "name": "¿Qué pasa con las niñas?",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878540",
+      "type": "movie",
+      "name": "Uma Mulher e Três Palhaços",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878539",
+      "type": "movie",
+      "name": "Días de angustia",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878535",
+      "type": "movie",
+      "name": "Empezar de Cero",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878519",
+      "type": "movie",
+      "name": "Dos Rayas",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878513",
+      "type": "movie",
+      "name": "Fue tu obra",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878509",
+      "type": "movie",
+      "name": "Eternidad",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878502",
+      "type": "movie",
+      "name": "Historia de una pingüina: Paulina",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878454",
+      "type": "movie",
+      "name": "O Sol e a Lua Nunca se Encontram",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
     },
     {
       "id": "tmdb:1878333",
       "type": "movie",
       "name": "Last Train au Zénith de Paris",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1878292",
-      "type": "movie",
-      "name": "La Casaccia",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1877900",
-      "type": "movie",
-      "name": "Cemetery",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1877222",
-      "type": "movie",
-      "name": "Cora",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1876173",
-      "type": "movie",
-      "name": "Guanti",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1875678",
-      "type": "movie",
-      "name": "Zumbis Universitários",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tt51288894",
-      "type": "movie",
-      "name": "Muck Up Day",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1874346",
-      "type": "movie",
-      "name": "Golden Retriever",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "14 Dec 2026 • IMDb 10.0"
-    },
-    {
-      "id": "tmdb:1873153",
-      "type": "movie",
-      "name": "Icarus is Dead",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1873117",
-      "type": "movie",
-      "name": "The Apartment",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tt53112694",
-      "type": "movie",
-      "name": "Trees - In Six Parts",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1872848",
-      "type": "movie",
-      "name": "Spiral",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1872254",
-      "type": "movie",
-      "name": "Britney",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1866539",
-      "type": "movie",
-      "name": "Manzanita Lane",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tt51288895",
-      "type": "movie",
-      "name": "Chosen",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "14 Dec 2026 • IMDb 10.0"
-    },
-    {
-      "id": "tmdb:1863404",
-      "type": "movie",
-      "name": "An Ex-Hooker's Christmas Nightmare",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tmdb:1862776",
-      "type": "movie",
-      "name": "NATURE MORTE",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": null,
-      "description": "14 Dec 2026"
-    },
-    {
-      "id": "tt52994172",
-      "type": "movie",
-      "name": "THE LOST IMAGINATION",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "14 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "14 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "15 Dec 2026",
+      "imdbRating": null,
+      "description": "15 Dec 2026"
     }
   ]
 }
