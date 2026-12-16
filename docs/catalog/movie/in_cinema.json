@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1881361",
+      "id": "tmdb:1882914",
       "type": "movie",
-      "name": "The Hermit II: Merry Cler-Monst-Mas",
+      "name": "Fate After Nuclear Bombs",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1881346",
+      "id": "tmdb:1882588",
       "type": "movie",
-      "name": "Homemade",
+      "name": "Trompe l'oeil",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
-      "imdbRating": null,
-      "description": "16 Dec 2026"
+      "releaseInfo": "17 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "17 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1881100",
+      "id": "tt53157639",
       "type": "movie",
-      "name": "Mare",
+      "name": "I Love Lucy: 75 Years of Laughter",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1880982",
+      "id": "tt52745685",
       "type": "movie",
-      "name": "good luck, final girl",
+      "name": "I'm on Observation Duty",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
-      "imdbRating": null,
-      "description": "16 Dec 2026"
+      "releaseInfo": "17 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "17 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1880336",
+      "id": "tt52745545",
       "type": "movie",
-      "name": "Sr. Cobranza",
+      "name": "Crawling",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1880299",
+      "id": "tmdb:1881269",
       "type": "movie",
-      "name": "Donde envejece el amor",
+      "name": "TUMINDAK",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1879970",
+      "id": "tt53506775",
       "type": "movie",
-      "name": "Valsa para Christine",
+      "name": "Sangue na Terra",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1879919",
+      "id": "tmdb:1879295",
       "type": "movie",
-      "name": "Entre les deux",
+      "name": "plaza",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1879763",
+      "id": "tmdb:1878524",
       "type": "movie",
-      "name": "Stellaria",
+      "name": "Tempos de Aurora",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1878466",
+      "id": "tmdb:1876962",
       "type": "movie",
-      "name": "Rosas Sangrentas",
+      "name": "Matias VS. A Máquina",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1878315",
+      "id": "tmdb:1876176",
       "type": "movie",
-      "name": "Meu Namorado é um Alienígena",
+      "name": "Lili Entre Imagens",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1878227",
+      "id": "tmdb:1876078",
       "type": "movie",
-      "name": "Hello! Pikmin: Train",
+      "name": "Our Father",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1877042",
+      "id": "tmdb:1874793",
       "type": "movie",
-      "name": "4",
+      "name": "Branquinho Básico",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1876169",
+      "id": "tmdb:1874599",
       "type": "movie",
-      "name": "Inércia",
+      "name": "Hidupku Untuk Maafmu",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1876151",
+      "id": "tmdb:1873175",
       "type": "movie",
-      "name": "À Flor das Sombras",
+      "name": "Minamo6 Warm Eternity",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1876125",
+      "id": "tmdb:1873150",
       "type": "movie",
-      "name": "Anything but the Ugly One",
+      "name": "Antes que ela me deixe",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1875075",
+      "id": "tmdb:1873132",
       "type": "movie",
-      "name": "Ebulição",
+      "name": "Além do Concreto",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1874754",
+      "id": "tmdb:1872903",
       "type": "movie",
-      "name": "Entre linhas, concreto e gelo: histórias do hoquéi em São Paulo",
+      "name": "Sur la trace des Indiens des Caraïbes",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1874646",
+      "id": "tmdb:1872811",
       "type": "movie",
-      "name": "Cinta Seusai Senja",
+      "name": "Dorothée - \"Se retrouver\"",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     },
     {
-      "id": "tmdb:1872984",
+      "id": "tmdb:1861859",
       "type": "movie",
-      "name": "Double V",
+      "name": "Pistachios' Iris",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "16 Dec 2026",
+      "releaseInfo": "17 Dec 2026",
       "imdbRating": null,
-      "description": "16 Dec 2026"
+      "description": "17 Dec 2026"
     }
   ]
 }
