@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1880613",
+      "id": "tmdb:1881361",
       "type": "movie",
-      "name": "The Right To Remain Silent",
+      "name": "The Hermit II: Merry Cler-Monst-Mas",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "15 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "16 Dec 2026",
+      "imdbRating": null,
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1880327",
+      "id": "tmdb:1881346",
       "type": "movie",
-      "name": "The King In Australia",
+      "name": "Homemade",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1880237",
+      "id": "tmdb:1881100",
       "type": "movie",
-      "name": "Holding The Flame",
+      "name": "Mare",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1879950",
+      "id": "tmdb:1880982",
       "type": "movie",
-      "name": "ÇA FAIT TOUJOURS RÊVER ? - AGRICULTEUR",
+      "name": "good luck, final girl",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "15 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "16 Dec 2026",
+      "imdbRating": null,
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1879869",
+      "id": "tmdb:1880336",
       "type": "movie",
-      "name": "Siapa Dia Sebenarnya",
+      "name": "Sr. Cobranza",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1879749",
+      "id": "tmdb:1880299",
       "type": "movie",
-      "name": "Educate Your Children",
+      "name": "Donde envejece el amor",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tt44567055",
+      "id": "tmdb:1879970",
       "type": "movie",
-      "name": "Street Birds",
+      "name": "Valsa para Christine",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878573",
+      "id": "tmdb:1879919",
       "type": "movie",
-      "name": "La Resiliencia",
+      "name": "Entre les deux",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878564",
+      "id": "tmdb:1879763",
       "type": "movie",
-      "name": "DOLIDX",
+      "name": "Stellaria",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878552",
+      "id": "tmdb:1878466",
       "type": "movie",
-      "name": "Valentina e Uma Câmera",
+      "name": "Rosas Sangrentas",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878547",
+      "id": "tmdb:1878315",
       "type": "movie",
-      "name": "¿Qué pasa con las niñas?",
+      "name": "Meu Namorado é um Alienígena",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878540",
+      "id": "tmdb:1878227",
       "type": "movie",
-      "name": "Uma Mulher e Três Palhaços",
+      "name": "Hello! Pikmin: Train",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878539",
+      "id": "tmdb:1877042",
       "type": "movie",
-      "name": "Días de angustia",
+      "name": "4",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878535",
+      "id": "tmdb:1876169",
       "type": "movie",
-      "name": "Empezar de Cero",
+      "name": "Inércia",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878519",
+      "id": "tmdb:1876151",
       "type": "movie",
-      "name": "Dos Rayas",
+      "name": "À Flor das Sombras",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878513",
+      "id": "tmdb:1876125",
       "type": "movie",
-      "name": "Fue tu obra",
+      "name": "Anything but the Ugly One",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878509",
+      "id": "tmdb:1875075",
       "type": "movie",
-      "name": "Eternidad",
+      "name": "Ebulição",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878502",
+      "id": "tmdb:1874754",
       "type": "movie",
-      "name": "Historia de una pingüina: Paulina",
+      "name": "Entre linhas, concreto e gelo: histórias do hoquéi em São Paulo",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878454",
+      "id": "tmdb:1874646",
       "type": "movie",
-      "name": "O Sol e a Lua Nunca se Encontram",
+      "name": "Cinta Seusai Senja",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     },
     {
-      "id": "tmdb:1878333",
+      "id": "tmdb:1872984",
       "type": "movie",
-      "name": "Last Train au Zénith de Paris",
+      "name": "Double V",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "15 Dec 2026",
+      "releaseInfo": "16 Dec 2026",
       "imdbRating": null,
-      "description": "15 Dec 2026"
+      "description": "16 Dec 2026"
     }
   ]
 }
