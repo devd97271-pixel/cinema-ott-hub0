@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tt53557751",
+      "id": "tmdb:1884452",
       "type": "movie",
-      "name": "Night Shift",
+      "name": "Premières traces d’Inoxtag",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1883630",
+      "id": "tmdb:1884391",
       "type": "movie",
-      "name": "Invitation to Beach",
+      "name": "Madre adolescente",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1883324",
+      "id": "tmdb:1884388",
       "type": "movie",
-      "name": "Megafamilierne - julespecial",
+      "name": "APPETITE",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1883311",
+      "id": "tmdb:1884381",
       "type": "movie",
-      "name": "Flystyrtet",
+      "name": "Nën hijen e Artës",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "17 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "18 Dec 2026",
+      "imdbRating": null,
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1883269",
+      "id": "tmdb:1884376",
       "type": "movie",
-      "name": "La Nation Tricolore",
+      "name": "SPECTACLE",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tt38975705",
+      "id": "tmdb:1884358",
       "type": "movie",
-      "name": "God Help Us!",
+      "name": "Yunus Aktaş: Maakt niet uit",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026 • UA"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1882914",
+      "id": "tmdb:1884354",
       "type": "movie",
-      "name": "Fate After Nuclear Bombs",
+      "name": "Tobi Kooiman: Best Of 3",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "17 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "18 Dec 2026",
+      "imdbRating": null,
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1882588",
+      "id": "tmdb:1884352",
       "type": "movie",
-      "name": "Trompe l'oeil",
+      "name": "Teun van den Elzen: Op positie",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "17 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "18 Dec 2026",
+      "imdbRating": null,
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tt53157639",
+      "id": "tmdb:1884348",
       "type": "movie",
-      "name": "I Love Lucy: 75 Years of Laughter",
+      "name": "Stefan Pop: Genoeg Over Mij",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1881316",
+      "id": "tmdb:1884347",
       "type": "movie",
-      "name": "Press Play",
+      "name": "Soundos El Ahmadi: Witte Ruis",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tt52745685",
+      "id": "tmdb:1884340",
       "type": "movie",
-      "name": "I'm on Observation Duty",
+      "name": "Sara Kroos: Prikkelarme Kermis",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "17 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "18 Dec 2026",
+      "imdbRating": null,
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1881288",
+      "id": "tmdb:1884337",
       "type": "movie",
-      "name": "The Way Out",
+      "name": "Ronald Snijders: Als Mens",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tt52745545",
+      "id": "tmdb:1884334",
       "type": "movie",
-      "name": "Crawling",
+      "name": "Alex Ploeg: Unplugged",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "17 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "18 Dec 2026",
+      "imdbRating": null,
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1881269",
+      "id": "tmdb:1883968",
       "type": "movie",
-      "name": "TUMINDAK",
+      "name": "The Scrapbook Anthology vol.1",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tt53506775",
+      "id": "tt40018295",
       "type": "movie",
-      "name": "Sangue na Terra",
+      "name": "Kuruppinte Kuzhimadam",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1879295",
+      "id": "tmdb:1882979",
       "type": "movie",
-      "name": "plaza",
+      "name": "She Doesn't Work Here",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1878524",
+      "id": "tmdb:1882910",
       "type": "movie",
-      "name": "Tempos de Aurora",
+      "name": "Micro Xerox : a mockumentary",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1876962",
+      "id": "tt53579060",
       "type": "movie",
-      "name": "Matias VS. A Máquina",
+      "name": "Могнуть Новый Год",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1876176",
+      "id": "tmdb:1882693",
       "type": "movie",
-      "name": "Lili Entre Imagens",
+      "name": "Kees van Amstel: Dit gaat allemaal van jullie eigen tijd af",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     },
     {
-      "id": "tmdb:1876078",
+      "id": "tmdb:1882686",
       "type": "movie",
-      "name": "Our Father",
+      "name": "Kim Schuddeboom: Doe Maar Rustig",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "17 Dec 2026",
+      "releaseInfo": "18 Dec 2026",
       "imdbRating": null,
-      "description": "17 Dec 2026"
+      "description": "18 Dec 2026"
     }
   ]
 }
