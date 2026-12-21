@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1887247",
+      "id": "tmdb:1887567",
       "type": "movie",
-      "name": "2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN KYOCERA DOME OSAKA",
+      "name": "So schön klingt Weihnachten!",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1887230",
+      "id": "tmdb:1887560",
       "type": "movie",
-      "name": "Karin Bloemen: Renaissance 2.0",
+      "name": "Dulce et Decorum est",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1886960",
+      "id": "tmdb:1886791",
       "type": "movie",
-      "name": "The Small Death That Occurred",
+      "name": "Harborea",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tt43616890",
+      "id": "tmdb:1886630",
       "type": "movie",
-      "name": "The Other Bennet Sister: Becoming Mrs Hayward",
+      "name": "Sophie Straat: Wie hoog vliegt",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1886142",
+      "id": "tmdb:1886433",
       "type": "movie",
-      "name": "Maple's Xmas",
+      "name": "Los palotes de Bianfa",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1886010",
+      "id": "tmdb:1886429",
       "type": "movie",
-      "name": "Ctrl",
+      "name": "Yendo, gerundio de ir",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1884884",
+      "id": "tmdb:1886179",
       "type": "movie",
-      "name": "Get Ready With Me to Make an Indie Short Film (Suck it!)",
+      "name": "Boxed In",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
-      "imdbRating": null,
-      "description": "20 Dec 2026"
+      "releaseInfo": "21 Dec 2026",
+      "imdbRating": "10.0",
+      "description": "21 Dec 2026 • IMDb 10.0"
     },
     {
-      "id": "tt53626708",
+      "id": "tmdb:1886115",
       "type": "movie",
-      "name": "Zew-Shaan",
+      "name": "De kerstbal met een verhaal 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1884329",
+      "id": "tmdb:1884953",
       "type": "movie",
-      "name": "As Visitas",
+      "name": "Corona Apresenta: Especial de Verão Katy Perry",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1883757",
+      "id": "tmdb:1883184",
       "type": "movie",
-      "name": "Write Our Own Script",
+      "name": "Poglavica",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1883615",
+      "id": "tmdb:1883172",
       "type": "movie",
-      "name": "Christmas Diary 5",
+      "name": "Još jedno leto",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1882838",
+      "id": "tmdb:1883151",
       "type": "movie",
-      "name": "Tierna the Boys the Show the Movie",
+      "name": "U zatečenoj sredini",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1882625",
+      "id": "tmdb:1881470",
       "type": "movie",
-      "name": "Malls at Christmas",
+      "name": "Santa Baby!",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1881409",
+      "id": "tmdb:1881460",
       "type": "movie",
-      "name": "What I Think About When I Think About Christmas",
+      "name": "Algo que tenga que ver con nosotros",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1881034",
+      "id": "tt53480492",
       "type": "movie",
-      "name": "What We Keep",
+      "name": "The Best Present",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1879356",
+      "id": "tmdb:1879768",
       "type": "movie",
-      "name": "Šťastný Nový",
+      "name": "The Unbeatable Mr. Donald",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1878019",
+      "id": "tmdb:1879296",
       "type": "movie",
-      "name": "Here to Stay",
+      "name": "Sentarum",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1877917",
+      "id": "tmdb:1878607",
       "type": "movie",
-      "name": "O Quarto Rei Mago",
+      "name": "Orphans' New Year Gifts",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1876770",
+      "id": "tmdb:1875610",
       "type": "movie",
-      "name": "Alan Yentob: A Life at the BBC",
+      "name": "Inside Aunt Bessie's at Christmas",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     },
     {
-      "id": "tmdb:1875105",
+      "id": "tmdb:1874692",
       "type": "movie",
-      "name": "Бръснач",
+      "name": "Coyote",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "20 Dec 2026",
+      "releaseInfo": "21 Dec 2026",
       "imdbRating": null,
-      "description": "20 Dec 2026"
+      "description": "21 Dec 2026"
     }
   ]
 }
