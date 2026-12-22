@@ -1,199 +1,199 @@
 {
   "metas": [
     {
-      "id": "tmdb:1888195",
+      "id": "tmdb:1888288",
       "type": "movie",
-      "name": "VM-eventyret som samlet Norge",
+      "name": "The Voice of an Angel",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
+      "releaseInfo": "23 Dec 2026",
       "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1888021",
-      "type": "movie",
-      "name": "Egy Vers.",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1887980",
-      "type": "movie",
-      "name": "Geronimo Stilton - Il tesoro perduto di Natale",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1887968",
-      "type": "movie",
-      "name": "Stones Thrown",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1886453",
-      "type": "movie",
-      "name": "Avri G",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1886228",
-      "type": "movie",
-      "name": "The Deportation Project",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1885561",
-      "type": "movie",
-      "name": "The Jinkx And Dela Holiday Show 2026",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1882989",
-      "type": "movie",
-      "name": "Santa's Revenge",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1882861",
-      "type": "movie",
-      "name": "Concert in Our Heads",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1881294",
-      "type": "movie",
-      "name": "Smile For The Camera",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1879670",
-      "type": "movie",
-      "name": "Roman Doduik - Adorable",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1879637",
-      "type": "movie",
-      "name": "Les Chevaliers du Fiel dans \"Vacances à Dubaï\"",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1873276",
-      "type": "movie",
-      "name": "eyeCharge",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1863462",
-      "type": "movie",
-      "name": "Sapne Kiske",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1851920",
-      "type": "movie",
-      "name": "In Search of Rainbow",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tt53092489",
-      "type": "movie",
-      "name": "Austrian Train at Christmas",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tmdb:1731669",
-      "type": "movie",
-      "name": "May We Never Meet Again",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026 • U"
-    },
-    {
-      "id": "tmdb:1726370",
-      "type": "movie",
-      "name": "The Greatest Showdown",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": null,
-      "description": "22 Dec 2026"
-    },
-    {
-      "id": "tt2937690",
-      "type": "movie",
-      "name": "Cyndi Lauper in Paris",
-      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
-      "posterShape": "landscape",
-      "releaseInfo": "22 Dec 2026",
-      "imdbRating": "8.5",
-      "description": "22 Dec 2026 • IMDb 8.5"
+      "description": "23 Dec 2026"
     },
     {
       "id": "tmdb:1887679",
       "type": "movie",
-      "name": "Sunburn",
+      "name": "曬傷",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1887565",
+      "type": "movie",
+      "name": "O du fröhliche - Deutschland singt",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1883144",
+      "type": "movie",
+      "name": "Mom For A Day",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1881098",
+      "type": "movie",
+      "name": "Les trésors des grands hôtels français",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1881058",
+      "type": "movie",
+      "name": "MARTA",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1878541",
+      "type": "movie",
+      "name": "Si Versailles m'était filmé",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1877093",
+      "type": "movie",
+      "name": "América Souza Especial 2 ANOS!",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1870500",
+      "type": "movie",
+      "name": "Helena : Le Hélé Tour La dernière",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1835391",
+      "type": "movie",
+      "name": "De Sidequest: Holiday Special",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1816487",
+      "type": "movie",
+      "name": "Feel the dead",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1800399",
+      "type": "movie",
+      "name": "The Voice Still Carries: The Aimee Mann Story",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1788793",
+      "type": "movie",
+      "name": "Limbo",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1788789",
+      "type": "movie",
+      "name": "Bad Dog",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1788781",
+      "type": "movie",
+      "name": "The Trial",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1708311",
+      "type": "movie",
+      "name": "Dragons : L'Envol de L'Espoir",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tmdb:1677491",
+      "type": "movie",
+      "name": "Sigma Males",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tt27811182",
+      "type": "movie",
+      "name": "The Education of Jane Cumming",
+      "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
+      "posterShape": "landscape",
+      "releaseInfo": "23 Dec 2026",
+      "imdbRating": null,
+      "description": "23 Dec 2026"
+    },
+    {
+      "id": "tt38518448",
+      "type": "movie",
+      "name": "En Route To",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
       "releaseInfo": "23 Dec 2026",
