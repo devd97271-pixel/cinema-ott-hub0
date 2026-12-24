@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tt53940361",
+      "id": "tmdb:1889566",
       "type": "movie",
-      "name": "Latte e biscotti",
+      "name": "CRIMSON VENOM",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1889129",
+      "id": "tmdb:1889225",
       "type": "movie",
-      "name": "Rule No 1: Never Trust A Pretty Lady",
+      "name": "Emily in Paris: A series retrospective",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1889032",
+      "id": "tmdb:1889153",
       "type": "movie",
-      "name": "Eyes of the Mechanical Man",
+      "name": "Mozaiek viert kerst met Nederland",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1889019",
+      "id": "tmdb:1889108",
       "type": "movie",
-      "name": "Carl Stanley - Ursäkta min skånska",
+      "name": "Vanunu e Totoii – A Revolta das Águas",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1888872",
+      "id": "tmdb:1888873",
       "type": "movie",
-      "name": "Fragments fantômes d'une ville en mouvement",
+      "name": "Corto de Navidad 3",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "23 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "24 Dec 2026",
+      "imdbRating": null,
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1888288",
+      "id": "tmdb:1888655",
       "type": "movie",
-      "name": "The Voice of an Angel",
+      "name": "MERRWOAR CHRISTMAS",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1887679",
+      "id": "tmdb:1888286",
       "type": "movie",
-      "name": "曬傷",
+      "name": "Minus One",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1887565",
+      "id": "tmdb:1888269",
       "type": "movie",
-      "name": "O du fröhliche - Deutschland singt",
+      "name": "Zázračná moc 3 - Tajomstvo v hlbinách",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1883144",
+      "id": "tt53072068",
       "type": "movie",
-      "name": "Mom For A Day",
+      "name": "Vianočný príbeh",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1881098",
+      "id": "tmdb:1887774",
       "type": "movie",
-      "name": "Les trésors des grands hôtels français",
+      "name": "The Ritual Deadlock",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
-      "imdbRating": "7.0",
-      "description": "23 Dec 2026 • IMDb 7.0"
+      "releaseInfo": "24 Dec 2026",
+      "imdbRating": null,
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1881058",
+      "id": "tmdb:1887723",
       "type": "movie",
-      "name": "MARTA",
+      "name": "PARALISI",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1878541",
+      "id": "tmdb:1887459",
       "type": "movie",
-      "name": "Si Versailles m'était filmé",
+      "name": "Mozaiek viert kerst met Nederland 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
-      "imdbRating": "7.0",
-      "description": "23 Dec 2026 • IMDb 7.0"
+      "releaseInfo": "24 Dec 2026",
+      "imdbRating": null,
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1877093",
+      "id": "tt53022129",
       "type": "movie",
-      "name": "América Souza Especial 2 ANOS!",
+      "name": "Kasi Express",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1870500",
+      "id": "tmdb:1886899",
       "type": "movie",
-      "name": "Helena : Le Hélé Tour La dernière",
+      "name": "All you need is love kerstspecial 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1856524",
+      "id": "tmdb:1886894",
       "type": "movie",
-      "name": "M Project -Prologue-",
+      "name": "Oh oh kerst 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1835391",
+      "id": "tt44912102",
       "type": "movie",
-      "name": "De Sidequest: Holiday Special",
+      "name": "All Creatures Great & Small - Whilst Shepherds Watched their Flocks",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1816487",
+      "id": "tmdb:1886113",
       "type": "movie",
-      "name": "Feel the dead",
+      "name": "Albert heijn life viert kerst 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1800399",
+      "id": "tmdb:1882881",
       "type": "movie",
-      "name": "The Voice Still Carries: The Aimee Mann Story",
+      "name": "Paint",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1788793",
+      "id": "tmdb:1882657",
       "type": "movie",
-      "name": "Limbo",
+      "name": "Le Père Noël aime les bêtises... et Bruno Guillon",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     },
     {
-      "id": "tmdb:1788789",
+      "id": "tmdb:1882645",
       "type": "movie",
-      "name": "Bad Dog",
+      "name": "La Dame aux camélias",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "23 Dec 2026",
+      "releaseInfo": "24 Dec 2026",
       "imdbRating": null,
-      "description": "23 Dec 2026"
+      "description": "24 Dec 2026"
     }
   ]
 }
