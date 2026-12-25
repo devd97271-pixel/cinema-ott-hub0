@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1889862",
+      "id": "tmdb:1890056",
       "type": "movie",
-      "name": "Au coeur de La Fonderie",
+      "name": "Les 10 artistes qui ont marqué l’année 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "24 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "25 Dec 2026",
+      "imdbRating": null,
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889728",
+      "id": "tmdb:1889996",
       "type": "movie",
-      "name": "Poslední sudička",
+      "name": "Stand and Deliver!",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889654",
+      "id": "tmdb:1889874",
       "type": "movie",
-      "name": "Cold Feet",
+      "name": "Wiwishoo",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
-      "imdbRating": "8.0",
-      "description": "24 Dec 2026 • IMDb 8.0"
+      "releaseInfo": "25 Dec 2026",
+      "imdbRating": null,
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889611",
+      "id": "tmdb:1889770",
       "type": "movie",
-      "name": "Requiem",
+      "name": "The Lost Child 2",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889608",
+      "id": "tmdb:1889676",
       "type": "movie",
-      "name": "Night Twenty-Four",
+      "name": "Quarter-Speed",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889566",
+      "id": "tmdb:1889468",
       "type": "movie",
-      "name": "CRIMSON VENOM",
+      "name": "Merry Christmas, Swedish Llama",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889225",
+      "id": "tmdb:1889395",
       "type": "movie",
-      "name": "Emily in Paris: A series retrospective",
+      "name": "Num campo limitado, através dos olhos que divagam, ela se apaixona por uma Cabeça.",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889153",
+      "id": "tmdb:1889360",
       "type": "movie",
-      "name": "Mozaiek viert kerst met Nederland",
+      "name": "Treaty of Purok Siyete",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1889108",
+      "id": "tmdb:1889357",
       "type": "movie",
-      "name": "Vanunu e Totoii – A Revolta das Águas",
+      "name": "Doors",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1888873",
+      "id": "tmdb:1889252",
       "type": "movie",
-      "name": "Corto de Navidad 3",
+      "name": "Rocketship Pa-North",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1888655",
+      "id": "tmdb:1889013",
       "type": "movie",
-      "name": "MERRWOAR CHRISTMAS",
+      "name": "Alga Worash",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1888286",
+      "id": "tmdb:1889005",
       "type": "movie",
-      "name": "Minus One",
+      "name": "Escape Room 2",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1888269",
+      "id": "tmdb:1888999",
       "type": "movie",
-      "name": "Zázračná moc 3 - Tajomstvo v hlbinách",
+      "name": "Ye Kifle Tarik",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tt53072068",
+      "id": "tmdb:1888900",
       "type": "movie",
-      "name": "Vianočný príbeh",
+      "name": "Matty's Coming Home",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1887774",
+      "id": "tt53909677",
       "type": "movie",
-      "name": "The Ritual Deadlock",
+      "name": "I Haaate the Holidays",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1887723",
+      "id": "tmdb:1888638",
       "type": "movie",
-      "name": "PARALISI",
+      "name": "Co 2 Go",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1887459",
+      "id": "tt43727178",
       "type": "movie",
-      "name": "Mozaiek viert kerst met Nederland 2026",
+      "name": "Rohini Aarane Taragathi",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026 • U"
     },
     {
-      "id": "tt53022129",
+      "id": "tmdb:1888611",
       "type": "movie",
-      "name": "Kasi Express",
+      "name": "Unbecoming Aswang",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1886899",
+      "id": "tmdb:1888547",
       "type": "movie",
-      "name": "All you need is love kerstspecial 2026",
+      "name": "enquanto eu não ouço sua voz",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     },
     {
-      "id": "tmdb:1886894",
+      "id": "tmdb:1888465",
       "type": "movie",
-      "name": "Oh oh kerst 2026",
+      "name": "Memories Of Her",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "24 Dec 2026",
+      "releaseInfo": "25 Dec 2026",
       "imdbRating": null,
-      "description": "24 Dec 2026"
+      "description": "25 Dec 2026"
     }
   ]
 }
