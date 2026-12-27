@@ -1,204 +1,204 @@
 {
   "metas": [
     {
-      "id": "tmdb:1890684",
+      "id": "tmdb:1890924",
       "type": "movie",
-      "name": "Un Natale a Roma",
+      "name": "Reflectere",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
-      "imdbRating": "10.0",
-      "description": "26 Dec 2026 • IMDb 10.0"
+      "releaseInfo": "27 Dec 2026",
+      "imdbRating": null,
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1890582",
+      "id": "tt53847488",
       "type": "movie",
-      "name": "Året der gik 2026",
+      "name": "Around my Axis",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1890563",
+      "id": "tmdb:1888453",
       "type": "movie",
-      "name": "Nailed It",
+      "name": "Empty Rooms",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1890243",
+      "id": "tmdb:1886674",
       "type": "movie",
-      "name": "Deep Cleaning",
+      "name": "Casse-Noisette ou le Royaume de la nuit",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tt39126182",
+      "id": "tmdb:1886127",
       "type": "movie",
-      "name": "Merry F-ing Christmas",
+      "name": "The winner takes it all: mooiste liedjes van Nederland 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1890045",
+      "id": "tmdb:1884426",
       "type": "movie",
-      "name": "Ye & Bianca",
+      "name": "SKINS",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1889642",
+      "id": "tmdb:1881234",
       "type": "movie",
-      "name": "Verificant el 2026",
+      "name": "Arc Fall",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1888992",
+      "id": "tmdb:1875977",
       "type": "movie",
-      "name": "Mad Love",
+      "name": "Becoming Michael Jackson",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1888931",
+      "id": "tt45962579",
       "type": "movie",
-      "name": "PSYKE",
+      "name": "How To Make a Killing on YouTube",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1888689",
+      "id": "tt51914144",
       "type": "movie",
-      "name": "Bieg",
+      "name": "Kamen Rider Shinobi: Final NinPOW!!!",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1887632",
+      "id": "tmdb:1804825",
       "type": "movie",
-      "name": "Goosey: The Year of Humiliation",
+      "name": "GRIFTER",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1886120",
+      "id": "tt34378281",
       "type": "movie",
-      "name": "The winner takes it all kerstspecial 2026",
+      "name": "Remit",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1885895",
+      "id": "tmdb:1790452",
       "type": "movie",
-      "name": "La Ch'tite Soirée",
+      "name": "KITTY, KITTY!",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1883535",
+      "id": "tmdb:1757363",
       "type": "movie",
-      "name": "The Wyndham Notes",
+      "name": "Carolini Pazini (Found Footage)",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1878137",
+      "id": "tmdb:1745818",
       "type": "movie",
-      "name": "AAA Guerra de Titanes 2026 - Week 2",
+      "name": "173h au coeur des mafias albanaises (partie 1)",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1857943",
+      "id": "tt43633789",
       "type": "movie",
-      "name": "We Cry Together",
+      "name": "3rd FLOOR",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026 • U/A 13+"
+      "description": "27 Dec 2026 • PG-13"
     },
     {
-      "id": "tt37379455",
+      "id": "tt41739006",
       "type": "movie",
-      "name": "The King's Trust",
+      "name": "Året var 1977",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
-      "imdbRating": "7.0",
-      "description": "26 Dec 2026 • IMDb 7.0"
+      "releaseInfo": "27 Dec 2026",
+      "imdbRating": null,
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1804652",
+      "id": "tmdb:1654880",
       "type": "movie",
-      "name": "London Vice",
+      "name": "Alexandria, Mon Amour",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1784204",
+      "id": "tmdb:1604487",
       "type": "movie",
-      "name": "unbearableness",
+      "name": "The Audition",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_19.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
+      "releaseInfo": "27 Dec 2026",
       "imdbRating": null,
-      "description": "26 Dec 2026"
+      "description": "27 Dec 2026 • A"
     },
     {
-      "id": "tmdb:1739612",
+      "id": "tmdb:1890896",
       "type": "movie",
-      "name": "Sunnyside",
+      "name": "Unphotogenic",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/upcoming_cinema_20.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Dec 2026",
-      "imdbRating": null,
-      "description": "26 Dec 2026"
+      "releaseInfo": "28 Dec 2026",
+      "imdbRating": "9.0",
+      "description": "28 Dec 2026 • IMDb 9.0"
     }
   ]
 }
