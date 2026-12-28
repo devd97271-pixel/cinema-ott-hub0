@@ -1,179 +1,179 @@
 {
   "metas": [
     {
-      "id": "tmdb:1891273",
+      "id": "tmdb:1891245",
       "type": "movie",
-      "name": "Oh My Bandi",
+      "name": "Plastic Skies",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tt0683245",
+      "id": "tmdb:1890896",
       "type": "movie",
-      "name": "SET IT OFF",
+      "name": "Unphotogenic",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
-      "imdbRating": null,
-      "description": "27 Dec 2026"
+      "releaseInfo": "28 Dec 2026",
+      "imdbRating": "9.0",
+      "description": "28 Dec 2026 • IMDb 9.0"
     },
     {
-      "id": "tt54107695",
+      "id": "tt51165942",
       "type": "movie",
-      "name": "Gabagool",
+      "name": "Starlight One",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1890924",
+      "id": "tt53994909",
       "type": "movie",
-      "name": "Reflectere",
+      "name": "Remembering Clint Eastwood: An Entertainment Tonight Special",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tt53847488",
+      "id": "tmdb:1888826",
       "type": "movie",
-      "name": "Around my Axis",
+      "name": "Ringer",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1888453",
+      "id": "tmdb:1887268",
       "type": "movie",
-      "name": "Empty Rooms",
+      "name": "Il était une fois La Belle au bois dormant",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1886674",
+      "id": "tmdb:1887259",
       "type": "movie",
-      "name": "Casse-Noisette ou le Royaume de la nuit",
+      "name": "Renosu 62, l'autre tragédie du sport corse",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1886127",
+      "id": "tmdb:1885928",
       "type": "movie",
-      "name": "The winner takes it all: mooiste liedjes van Nederland 2026",
+      "name": "Pour le Jura, un clap",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1884426",
+      "id": "tt38777529",
       "type": "movie",
-      "name": "SKINS",
+      "name": "Fairy Rort",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1881307",
+      "id": "tmdb:1870361",
       "type": "movie",
-      "name": "HUSH",
+      "name": "De film van het jaar 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1881234",
+      "id": "tt44872964",
       "type": "movie",
-      "name": "Arc Fall",
+      "name": "Eli",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1875977",
+      "id": "tmdb:1833922",
       "type": "movie",
-      "name": "Becoming Michael Jackson",
+      "name": "Thursday Nights at The Regency Tavern or: How I Learned To Stop Worrying And Love Their Songs",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tt45962579",
+      "id": "tt2178993",
       "type": "movie",
-      "name": "How To Make a Killing on YouTube",
+      "name": "Clowns",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
-      "imdbRating": null,
-      "description": "27 Dec 2026"
+      "releaseInfo": "28 Dec 2026",
+      "imdbRating": "5.0",
+      "description": "28 Dec 2026 • IMDb 5.0"
     },
     {
-      "id": "tmdb:1810827",
+      "id": "tt47398707",
       "type": "movie",
-      "name": "Wonnie's Childhood",
+      "name": "Lucky Lacki 2",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tt51914144",
+      "id": "tt46663692",
       "type": "movie",
-      "name": "Kamen Rider Shinobi: Final NinPOW!!!",
+      "name": "The Conjunction",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026 • U/A 16+"
     },
     {
-      "id": "tmdb:1804825",
+      "id": "tmdb:1712392",
       "type": "movie",
-      "name": "GRIFTER",
+      "name": "Luke And Callum Hit The Road",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tt34378281",
+      "id": "tt37919722",
       "type": "movie",
-      "name": "Remit",
+      "name": "Until the Day Ends",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "27 Dec 2026",
+      "releaseInfo": "28 Dec 2026",
       "imdbRating": null,
-      "description": "27 Dec 2026"
+      "description": "28 Dec 2026"
     },
     {
-      "id": "tmdb:1790452",
+      "id": "tmdb:1891810",
       "type": "movie",
-      "name": "KITTY, KITTY!",
+      "name": "Yannick Nezet Seguin et l'Orchestre Métropolitain: Des Airs de Fêtes",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
       "releaseInfo": "27 Dec 2026",
@@ -181,9 +181,9 @@
       "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1757363",
+      "id": "tmdb:1891720",
       "type": "movie",
-      "name": "Carolini Pazini (Found Footage)",
+      "name": "El Enemigo",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
       "releaseInfo": "27 Dec 2026",
@@ -191,9 +191,9 @@
       "description": "27 Dec 2026"
     },
     {
-      "id": "tmdb:1745818",
+      "id": "tmdb:1891516",
       "type": "movie",
-      "name": "173h au coeur des mafias albanaises (partie 1)",
+      "name": "Kalavaramaaye Madhilo (Restlessness in Heart)",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
       "releaseInfo": "27 Dec 2026",
