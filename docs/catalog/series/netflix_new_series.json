@@ -61,14 +61,14 @@
       "description": "14 Jan 2005 • IMDb 7.7 • Netflix"
     },
     {
-      "id": "tmdb:106316",
+      "id": "tt26679485",
       "type": "series",
-      "name": "My 'Arranged' Marriage Story",
+      "name": "The Story of Park's Marriage Contract",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/netflix_new_s_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "26 Oct 2018",
-      "imdbRating": null,
-      "description": "26 Oct 2018 • Netflix"
+      "releaseInfo": "24 Nov 2023",
+      "imdbRating": "7.5",
+      "description": "24 Nov 2023 • IMDb 7.5 • Netflix"
     }
   ]
 }
