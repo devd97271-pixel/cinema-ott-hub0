@@ -1,189 +1,189 @@
 {
   "metas": [
     {
-      "id": "tmdb:1894511",
+      "id": "tmdb:1895012",
       "type": "movie",
-      "name": "new year",
+      "name": "Kauthukam",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_1.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1894421",
+      "id": "tmdb:1894587",
       "type": "movie",
-      "name": "Final Film of 2026 / First Film of 2027",
+      "name": "Ben A-V Camp",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_2.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
-      "imdbRating": null,
-      "description": "01 Jan 2027"
+      "releaseInfo": "02 Jan 2027",
+      "imdbRating": "10.0",
+      "description": "02 Jan 2027 • IMDb 10.0"
     },
     {
-      "id": "tt54302435",
+      "id": "tmdb:1894568",
       "type": "movie",
-      "name": "Şafak Sökmeden",
+      "name": "Operation: Rarotonga",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_3.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
-      "imdbRating": null,
-      "description": "01 Jan 2027"
+      "releaseInfo": "02 Jan 2027",
+      "imdbRating": "10.0",
+      "description": "02 Jan 2027 • IMDb 10.0"
     },
     {
-      "id": "tmdb:1894403",
+      "id": "tmdb:1893256",
       "type": "movie",
-      "name": "Ankets  7",
+      "name": "PROOF",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_4.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1894392",
+      "id": "tmdb:1891927",
       "type": "movie",
-      "name": "Hakime 2026",
+      "name": "LAURA - Die Welt der Laura Dahlmeier",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_5.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1893900",
+      "id": "tt46663192",
       "type": "movie",
-      "name": "The Alexandria Sonata",
+      "name": "Rambling",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_6.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1893703",
+      "id": "tmdb:1890365",
       "type": "movie",
-      "name": "Under the bark",
+      "name": "Hommage à Belmondo, 5 ans déjà",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_7.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1893445",
+      "id": "tmdb:1887137",
       "type": "movie",
-      "name": "TV4:s Nyårskarameller 2026",
+      "name": "女たちのミュニシパリズム",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_8.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tt53627502",
+      "id": "tmdb:1882740",
       "type": "movie",
-      "name": "Bernie Taupin: Life, Music, Elton & Me",
+      "name": "The Shipwreck and the Ancient Computer",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_9.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892877",
+      "id": "tmdb:1879467",
       "type": "movie",
-      "name": "La vuelta a España en 3 Alsas",
+      "name": "AEW Collision: New Year's Smash 2026",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_10.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
-      "imdbRating": "9.7",
-      "description": "01 Jan 2027 • IMDb 9.7"
+      "releaseInfo": "02 Jan 2027",
+      "imdbRating": null,
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892833",
+      "id": "tt53093506",
       "type": "movie",
-      "name": "Survival",
+      "name": "Robbe'",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_11.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892707",
+      "id": "tmdb:1866743",
       "type": "movie",
-      "name": "I Got The Power",
+      "name": "PWJ New Year New Enemies",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_12.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892692",
+      "id": "tt52803323",
       "type": "movie",
-      "name": "The Salem's Night 2027",
+      "name": "Venice Kiss",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_13.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892655",
+      "id": "tt52737653",
       "type": "movie",
-      "name": "Thank you, Mom",
+      "name": "Cut to Red",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_14.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892517",
+      "id": "tmdb:1815909",
       "type": "movie",
-      "name": "ACT III",
+      "name": "Phantasm",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_15.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892071",
+      "id": "tmdb:1793130",
       "type": "movie",
-      "name": "Eastkids",
+      "name": "Recomece pelo Rosto",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_16.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1892066",
+      "id": "tmdb:1648962",
       "type": "movie",
-      "name": "\"Reality\"",
+      "name": "A Woman, a Ghost and a Family",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_17.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
+      "releaseInfo": "02 Jan 2027",
       "imdbRating": null,
-      "description": "01 Jan 2027"
+      "description": "02 Jan 2027"
     },
     {
-      "id": "tmdb:1891884",
+      "id": "tt39029658",
       "type": "movie",
-      "name": "Srotas",
+      "name": "Dire Duplicity",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_18.jpg",
       "posterShape": "landscape",
-      "releaseInfo": "01 Jan 2027",
-      "imdbRating": null,
-      "description": "01 Jan 2027"
+      "releaseInfo": "02 Jan 2027",
+      "imdbRating": "7.0",
+      "description": "02 Jan 2027 • IMDb 7.0"
     },
     {
-      "id": "tt53858502",
+      "id": "tmdb:1895150",
       "type": "movie",
-      "name": "Wally Meets Dick Tracy",
+      "name": "The End",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_19.jpg",
       "posterShape": "landscape",
       "releaseInfo": "01 Jan 2027",
@@ -191,9 +191,9 @@
       "description": "01 Jan 2027"
     },
     {
-      "id": "tt42575978",
+      "id": "tmdb:1895068",
       "type": "movie",
-      "name": "Madanika",
+      "name": "Das Neinhorn",
       "poster": "https://devd97271-pixel.github.io/cinema-ott-hub0/images/in_cinema_20.jpg",
       "posterShape": "landscape",
       "releaseInfo": "01 Jan 2027",
